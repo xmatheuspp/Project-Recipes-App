@@ -1,0 +1,40 @@
+.alignDiv {
+  float: left;
+  justify-content: center;
+  margin-left: 13px;
+  margin-top: 3px;
+}
+
+.imageRecipe {
+  border: 1px solid rgb(248, 183, 2);
+  border-radius: 8px;
+  width: 160px;
+}
+
+.bodyLayout {
+  background: #111;
+  background-attachment: fixed;
+  background-image: url('../../images/BackgroundMelhor.avif');
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: 57vh;
+}
+
+.bodyDrinks {
+  background: #111;
+  background-attachment: fixed;
+  background-image: url('../../images/BackgroundPage.jpg');
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: 110vh;
+}
+
+.imageRecipeName {
+  background-color: rgba(0, 0, 0, 0.479);
+  border: 0.3px solid rgb(248, 183, 2);
+  border-radius: 4px;
+  color: rgb(248, 182, 2);
+  font-weight: 700;
+  margin-top: 5px;
+  text-align: center;
+}

@@ -1,0 +1,49 @@
+.buttonFavorite {
+  background-color: #11111136;
+  border: 1px solid orangered;
+  border-radius: 8px;
+  bottom: 2px;
+  color: orange;
+  left: 23%;
+  margin-right: 10px;
+  margin-top: 5px;
+  position: relative;
+  width: 200px;
+}
+
+.buttonsFavorite {
+  border: 2px solid red;
+  bottom: 1px;
+  margin: 0;
+  z-index: 9999;
+}
+
+.favoriteButton {
+  background: none;
+  border: none;
+
+  /* border: 2px solid red; */
+  bottom: -240px;
+  margin: 0;
+  position: absolute;
+  right: 5px;
+  transition: all 0.5s ease;
+  width: 40px;
+  z-index: 9999;
+}
+
+.favoriteButtonImage {
+  width: 30px;
+  z-index: 9999;
+}
+
+.buttonCopy {
+  background: none;
+  border: none;
+  bottom: -240px;
+  left: 6px;
+  margin: 0;
+  position: absolute;
+  width: 25px;
+  z-index: 99;
+}

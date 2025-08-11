@@ -1,0 +1,28 @@
+.FooterContainer {
+  bottom: 0;
+  display: flex;
+  justify-content: space-between;
+  margin-left: 10px;
+  position: fixed;
+  width: 340px;
+  z-index: 1;
+}
+
+.buttonFooter {
+  background-color: rgba(33, 34, 16, 0);
+  border: none;
+  display: flex;
+  justify-content: center;
+  margin: 8px;
+  padding: 5px;
+
+}
+
+.imgFooterMeals {
+  align-self: center;
+  width: 65px;
+}
+
+.imgFooterDrink {
+  width: 55px;
+}

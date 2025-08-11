@@ -1,0 +1,95 @@
+.divFormat {
+  background: #111;
+  background-attachment: fixed;
+  background-image: url('../../images/Foto-RecipeDetails.png');
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: 90vh;
+  color: orange;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  width: 360px;
+}
+
+.backgroundDetails {
+  background-color: rgba(17, 17, 17, 0.651);
+  border-radius: 8px;
+  height: 62vh;
+  width: 360px;
+
+}
+
+.imgDetails {
+  background-color: #111;
+  border: 1px solid rgba(255, 166, 0, 0.74);
+  border-radius: 8px;
+  display: flex;
+  margin: 20px auto;
+  margin-bottom: 100px;
+  width: 330px;
+}
+
+.titleDetails {
+  border: orange solid 1px;
+  border-radius: 8px;
+  bottom: 90px;
+  margin-left: 15px;
+  max-width: 330px;
+  position: relative;
+  text-align: center;
+}
+
+.divIngredientsGeral {
+  display: flex;
+  flex-direction: column;
+}
+
+.divIngredientAll {
+  background-color: rgba(17, 17, 17, 0.616);
+  bottom: 200px;
+  color: rgb(255, 214, 137);
+  font-weight: 700;
+  margin-top: 10px;
+  max-height: 100px;
+  overflow-y: scroll;
+  padding-left: 15px;
+}
+
+.instructionsDiv {
+  background-color: rgba(17, 17, 17, 0.616);
+  margin-top: 33px;
+  max-height: 100px;
+  overflow-y: scroll;
+  padding: 15px;
+}
+
+.instructions {
+  font-size: 15px;
+  letter-spacing: 2px;
+  margin-top: 5px;
+}
+
+.Alcool {
+  color: rgb(255, 80, 27);
+  margin-left: 15px;
+}
+
+.alcoolDiv {
+  background-color: rgba(17, 17, 17, 0.616);
+  margin: 6px 0;
+}
+
+.divCarroselButton {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  margin-top: 32px;
+}
+
+.category {
+  background-color: rgba(0, 0, 0, 0.247);
+  color: rgb(255, 80, 27);
+  margin-left: 6px;
+  padding: 6px;
+}

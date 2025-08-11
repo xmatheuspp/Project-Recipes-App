@@ -1,0 +1,42 @@
+.imgIcon {
+  border: 5px red solid;
+}
+
+.styleHeader {
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  max-width: 360px;
+}
+
+.buttonHeader {
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.button:hover {
+  opacity: 99%;
+
+}
+
+.imgButton {
+  margin-top: 8px;
+  width: 40px;
+}
+
+.h1title {
+  color: orange;
+  font-size: 40px;
+  max-width: 340px;
+  text-align: center;
+
+}
+
+.backgroundFavorite {
+  background-attachment: fixed;
+  background-color: #111;
+
+  /* background-image: url('../../images/BackgroundPage.jpg'); */
+  background-position: center;
+}

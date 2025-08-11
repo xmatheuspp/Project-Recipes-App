@@ -1,0 +1,37 @@
+.iconsContainer {
+  display: inline-block;
+  padding: 21.9px;
+  text-align: center;
+  width: 68px;
+}
+
+.iconsDrinks {
+  align-items: center;
+  background: none;
+  border : none;
+  clear: both;
+  display: flex;
+  justify-content: center;
+  margin-left: 10px;
+  width: 25px;
+
+}
+
+.iconsContainerAll {
+  background: none;
+  border : none;
+  bottom: 10px;
+  clear: both;
+  display: flex;
+  left: 10px;
+  margin: 10px auto;
+  position: relative;
+  width: 68px;
+}
+
+.imgFormat {
+  bottom: -8px;
+  margin-bottom: 10px;
+  position: relative;
+}
+

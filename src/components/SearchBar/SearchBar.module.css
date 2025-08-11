@@ -1,0 +1,74 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap') ;
+
+.styleSearchBar {
+  display: flex;
+  flex-direction: column;
+}
+
+.testInput {
+  font-size: 30px;
+}
+
+.imgSearch {
+  width: 30px;
+}
+
+.imageSearchButton {
+  background-color: rgba(2, 69, 192, 0.089);
+  border: none;
+}
+
+.ButtonBuscar {
+  background-color: rgba(255, 166, 0, 0.219);
+  border: none;
+  border-radius: 8px;
+  color: #111;
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  padding: 6px;
+  width: 342px;
+}
+
+.inputRadio {
+  background-color: rgb(235, 169, 46);
+  width: 5vw;
+}
+
+.labelRadio {
+  color: rgba(241, 166, 5, 0.932);
+  cursor: pointer;
+  font-family: Roboto , sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  padding: 6px;
+  width: 300px;
+}
+
+.labelRadio:hover {
+  font-family: Roboto , sans-serif;
+  font-size: 23px;
+  font-weight: 700;
+}
+
+.divRadios {
+  align-items: center;
+  background-color: rgba(17, 25, 40, 0.486);
+  display: flex;
+  margin: 2px;
+  width: 340px;
+}
+
+.searchInput {
+  background: none;
+  border: 1px solid orange;
+  border-radius: 8px;
+  padding: 5;
+}
+
+.searchInput::placeholder {
+  color: orange;
+  margin-left: 5px;
+  padding: 5px;
+}

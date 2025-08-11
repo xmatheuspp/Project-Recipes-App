@@ -1,0 +1,117 @@
+.backgroundFavorite {
+  background-attachment: fixed;
+  background-color: #111;
+  background-image: url('../../images/BackgroundMelhor.avif') ;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: 57vh;
+  display: flex;
+  flex-direction: column;
+  min-height: 131vh;
+
+  /* margin-bottom: 200px; */
+  padding-bottom: 70px;
+}
+
+.gradient {
+  background: linear-gradient(180deg, rgba(1, 1, 1, 1) 6%, rgba(0, 0, 0, 0.6979166666666667) 14%, rgba(0, 0, 0, 0.4318102240896359) 18%, rgba(0, 0, 0, 0.227328431372549) 21%, rgba(0, 0, 0, 0) 34%, rgba(0, 0, 0, 0) 67%, rgba(0, 0, 0, 0.23) 75%, rgba(0, 0, 0, 0.43) 80%, rgba(0, 0, 0, 0.7931547619047619) 87%, rgba(0, 0, 0, 1) 94%);
+  background-color: #11111118;
+}
+
+.imageFavorite {
+  border: 1px solid orange;
+  border-radius: 8px;
+  width: 330px;
+}
+
+.divFormat {
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  margin-top: 30px;
+}
+
+.buttonFavorite {
+  background-color: #11111136;
+  border: 1px solid orange;
+  border-radius: 8px;
+  color: orange;
+  margin-left: 15px;
+  margin-top: 5px;
+  width: 330px;
+}
+
+.titleFavorite {
+  background: none;
+  color: orange;
+  text-align: center;
+  text-decoration: dashed;
+}
+
+.formatImageDiv {
+  display: flex;
+  justify-content: center;
+}
+
+.buttonsFavorite {
+  display: flex;
+  justify-content: flex-end;
+  margin: -50px 0;
+  z-index: 9999;
+
+}
+
+.favoriteButton {
+  background: none;
+  border: 0;
+  margin: 10px;
+  transition: all 0.5s ease;
+  width: 40px;
+}
+
+
+.favoriteButtonImage {
+  width: 30px;
+}
+
+.buttonCopy {
+  background: none;
+  border: 0;
+  width: 25px;
+}
+
+.buttonCopy:after {
+  background: none;
+  border: 0;
+  transition: all 0.5s ease;
+  width: 25px;
+}
+
+.buttonCopy:hover {
+  border: 1px orange solid;
+
+  /* transform: scale(50px); */
+}
+
+
+.divNationality {
+  background-color: #11111163;
+  border-radius: 8px;
+  bottom: 20px;
+  color: orange;
+  display: flex;
+  flex-direction: column;
+  left: 15px;
+
+  /* margin-bottom: 30px; */
+
+  /* margin: 60px; */
+  padding: 8px;
+  position: relative;
+  width: 330px;
+  z-index: 1;
+}
+
+.categoryLetter {
+  margin: 0;
+}

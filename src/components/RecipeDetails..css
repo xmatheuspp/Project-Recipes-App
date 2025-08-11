@@ -1,0 +1,16 @@
+.carousel {
+  border-radius: 5px;
+  display: flex;
+  overflow: scroll;
+  overflow-x: auto;
+  width: 380px;
+}
+
+.carousel img {
+  border-radius: 10px;
+  display: flex;
+  justify-content: space-around;
+  max-height: 500px;
+  max-width: 200px;
+  padding: 5px;
+}
